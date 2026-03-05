@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  dentist-bot:
+    build: .
+    container_name: dentist-bot
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
